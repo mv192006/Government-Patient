@@ -1,0 +1,7 @@
+{
+  "name": "Solapur District Health Monitoring System",
+  "description": "A comprehensive healthcare management platform for patients and doctors in Solapur district, featuring appointment booking, record management, and health analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
